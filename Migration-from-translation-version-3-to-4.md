@@ -1,0 +1,56 @@
+## Migration from translation version 3 to 4:
+
+### Modify:
+```
+"{x} {y} {z} {direction} {time}" -> "{x} {y} {z} {direction} {HH}:{MM}"
+```
+
+## Migration from config version 3 to 4:
+
+### Add:
+```
+legacy: false
+```
+<details>
+  <summary>Default config file for reference</summary>
+  
+  ```yaml
+#DO NOT CHANGE THE FILE FORMAT VERSION WITHOUT KNOWING WHAT YOU'RE DOING!
+file_format: 4
+
+default_settings:
+    visibility:
+        is_visible: true
+
+    direction:
+        is_visible: true
+        default_type: 0
+
+    location:
+        is_visible: true
+        default_type: 0
+
+    time:
+        is_visible: true
+        default_type: 0
+
+globals:
+    visibility:
+        is_enabled: true
+    direction:
+        is_enabled: true
+    location:
+        is_enabled: true
+    time:
+        is_enabled: true
+
+legacy: false
+#time zone offset from the timezone of the server host
+time_offset: 0
+#how often the bossbar refreshes for all players
+bossbar_refresh_interval: 1
+
+#cr command has reload sub subcommand requiring the "cr.reload" permission
+  ```
+  
+</details>
