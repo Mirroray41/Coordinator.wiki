@@ -4,3 +4,5 @@
 ### Migration to the latest version available here:
 - [translation.yml](/Mirroray41/Coordinator/wiki/Translation-ver-3-%E2%80%90--4)
 - [config.yml](/Mirroray41/Coordinator/wiki/Config-ver-3-%E2%80%90--4)
+
+#### Papi placeholder: %coordinator_title% -> returns bossbar title text for player
