@@ -1,3 +1,6 @@
 ## Welcome to the Coordinator wiki!
 
 - I'm going to try to keep adding updates here on how to migrate config files between versions but I don't promise anything.
+### Migration to the latest version available here:
+- https://github.com/Mirroray41/Coordinator/wiki/Config-ver-3-%E2%80%90--4
+- https://github.com/Mirroray41/Coordinator/wiki/Translation-ver-3-%E2%80%90--4
