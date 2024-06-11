@@ -48,6 +48,7 @@ globals:
         is_enabled: true
 
 
+# colors available are: RED, YELLOW, GREEN, BLUE, PURPLE, WHITE
 style:
     north: RED
     north_east: WHITE
