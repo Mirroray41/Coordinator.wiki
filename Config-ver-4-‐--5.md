@@ -1,0 +1,74 @@
+## Migration from config version 4 to 5:
+### Add:
+```yml
+style:
+    north: RED
+    north_east: WHITE
+    east: YELLOW
+    south_east: WHITE
+    south: GREEN
+    south_west: WHITE
+    west: BLUE
+    north_west: WHITE
+
+    unknown: PURPLE
+```
+
+<details>
+  <summary>Default config file for reference</summary>
+  
+  ```yaml
+#DO NOT CHANGE THE FILE FORMAT VERSION WITHOUT KNOWING WHAT YOU'RE DOING!
+file_format: 5
+
+default_settings:
+    visibility:
+        is_visible: true
+
+    direction:
+        is_visible: true
+        default_type: 0
+
+    location:
+        is_visible: true
+        default_type: 0
+
+    time:
+        is_visible: true
+        default_type: 0
+
+globals:
+    visibility:
+        is_enabled: true
+    direction:
+        is_enabled: true
+    location:
+        is_enabled: true
+    time:
+        is_enabled: true
+
+
+style:
+    north: RED
+    north_east: WHITE
+    east: YELLOW
+    south_east: WHITE
+    south: GREEN
+    south_west: WHITE
+    west: BLUE
+    north_west: WHITE
+
+    unknown: PURPLE
+
+
+legacy: false
+#time zone offset from the timezone of the server host
+time_offset: 0
+#how often the bossbar refreshes for all players
+bossbar_refresh_interval: 1
+
+#cr command has reload sub subcommand requiring the "cr.reload" permission
+
+  ```
+  
+</details>
